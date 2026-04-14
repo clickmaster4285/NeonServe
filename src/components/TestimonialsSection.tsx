@@ -6,7 +6,7 @@ import { Star, ChevronLeft, ChevronRight } from "lucide-react";
 gsap.registerPlugin(ScrollTrigger);
 
 const testimonials = [
-  { name: "Usman K.", role: "Owner, Club Neon Lahore", text: "Clickmasters completely revolutionized how we handle peak hours. Our bartenders are faster, our inventory is tighter, and our revenue has jumped 25%." },
+  { name: "Usman K.", role: "Owner, Club Neon Lahore", text: "NeonServe completely revolutionized how we handle peak hours. Our bartenders are faster, our inventory is tighter, and our revenue has jumped 25%." },
   { name: "Sarah A.", role: "Manager, SkyBar Islamabad", text: "The multi-terminal sync is a game changer. All our floors are connected seamlessly now. The team was amazing to work with." },
   { name: "Ali R.", role: "Founder, The Underground Karachi", text: "We went from manual chaos to automated precision. Zero billing errors since we switched. Best investment we've made." },
   { name: "Fatima Z.", role: "Operations, Pulse Lounge", text: "Their support team is incredible — always available, even at 2 AM on a Saturday night. That's the kind of partner every venue needs." },
@@ -40,7 +40,7 @@ const TestimonialsSection = () => {
     <section id="testimonials" ref={ref} className="section-padding section-darker">
       <div className="max-w-4xl mx-auto text-center">
         <div className="testimonial-section-title">
-          <p className="text-sm uppercase tracking-[0.2em] text-neon-pink font-display mb-4">Testimonials</p>
+          <p className="text-sm uppercase tracking-[0.2em] text-neon-purple font-display mb-4">Testimonials</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold mb-16">
             What Our <span className="neon-text">Clients Say</span>
           </h2>

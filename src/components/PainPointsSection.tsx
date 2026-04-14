@@ -32,7 +32,7 @@ const PainPointsSection = () => {
   return (
     <section ref={ref} className="section-padding section-dark">
       <div className="max-w-7xl mx-auto text-center">
-        <p className="text-sm uppercase tracking-[0.2em] text-neon-pink font-display mb-4">Sound Familiar?</p>
+        <p className="text-sm uppercase tracking-[0.2em] text-neon-purple font-display mb-4">Sound Familiar?</p>
         <h2 className="text-3xl md:text-5xl font-display font-bold mb-16">
           The <span className="neon-text">Nightlife Struggles</span> Are Real
         </h2>

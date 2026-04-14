@@ -44,7 +44,7 @@
     --glass-bg: 240 15% 10%;
     --glass-border: 240 10% 20%;
 
-    --gradient-neon: linear-gradient(135deg, hsl(270 80% 60%), hsl(330 80% 55%), hsl(220 90% 60%));
+    --gradient-neon: linear-gradient(135deg, hsl(270 80% 60%), hsl(330 80% 55%));
     --gradient-neon-subtle: linear-gradient(135deg, hsl(270 80% 60% / 0.15), hsl(330 80% 55% / 0.15));
     --gradient-dark: linear-gradient(180deg, hsl(240 15% 3%), hsl(240 15% 8%));
 

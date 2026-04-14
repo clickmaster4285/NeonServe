@@ -30,7 +30,7 @@ const FeaturesSection = () => {
     <section id="features" ref={ref} className="section-padding section-dark">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <p className="text-sm uppercase tracking-[0.2em] text-neon-cyan font-display mb-4">Features</p>
+          <p className="text-sm uppercase tracking-[0.2em] text-neon-purple font-display mb-4">Features</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold">
             Everything You Need to <span className="neon-text">Dominate the Night</span>
           </h2>
@@ -38,8 +38,8 @@ const FeaturesSection = () => {
         <div className="features-grid grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {features.map((f, i) => (
             <div key={i} className={`feature-card glass-card p-8 group hover:neon-glow transition-all duration-500 cursor-default ${i === 4 ? "sm:col-span-2 lg:col-span-1" : ""}`}>
-              <div className="w-14 h-14 rounded-xl flex items-center justify-center bg-neon-blue/10 group-hover:bg-neon-blue/20 transition-colors mb-6">
-                <f.icon className="w-7 h-7 text-neon-blue" />
+              <div className="w-14 h-14 rounded-xl flex items-center justify-center bg-neon-purple/10 group-hover:bg-neon-purple/20 transition-colors mb-6">
+                <f.icon className="w-7 h-7 text-neon-purple" />
               </div>
               <h3 className="font-display text-xl font-bold mb-3">{f.title}</h3>
               <p className="text-muted-foreground font-body text-sm leading-relaxed">{f.desc}</p>

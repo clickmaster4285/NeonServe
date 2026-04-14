@@ -62,16 +62,14 @@ const HeroSection = () => {
 
       <div className="relative z-10 flex flex-col items-center justify-center h-full text-center px-4">
         <div ref={headlineRef}>
-          <p className="text-sm md:text-base uppercase tracking-[0.3em] text-neon-purple font-display mb-6">
-            Smart POS for Nightlife
-          </p>
-          <h1 className="text-4xl md:text-6xl lg:text-8xl font-display font-black leading-tight mb-6">
-            Run Your Night.
+        
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-black leading-tight mb-6">
+           Less chaos.
             <br />
-            <span className="neon-text">Own Every Moment.</span>
+            <span className="neon-text">More flow.</span>
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto font-body">
-            Smart POS & management system built for high-volume nightlife venues.
+            Run your bar or nightclub with a system designed to handle peak hours without slowing your staff down.
           </p>
         </div>
         <div ref={ctaRef} className="mt-10 flex flex-col sm:flex-row gap-4">

@@ -26,7 +26,7 @@ const SolutionSection = () => {
     <section id="solution" ref={ref} className="section-padding section-darker">
       <div className="max-w-7xl mx-auto text-center">
         <div className="solution-text mb-16">
-          <p className="text-sm uppercase tracking-[0.2em] text-neon-blue font-display mb-4">The Solution</p>
+          <p className="text-sm uppercase tracking-[0.2em] text-neon-purple font-display mb-4">The Solution</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold mb-6">
             Built for Speed. <span className="neon-text">Designed for Chaos.</span>
           </h2>

@@ -35,8 +35,8 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between h-20">
         <a href="#" className="font-display text-xl font-bold tracking-wider">
-          <span className="neon-text">CLICK</span>
-          <span className="text-foreground">MASTERS</span>
+          <span className="neon-text">Neon</span>
+          <span className="text-foreground">Serve</span>
         </a>
 
         <div className="hidden lg:flex items-center gap-8">

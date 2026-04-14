@@ -65,7 +65,7 @@ const CaseStudiesSection = () => {
               <div className="space-y-3">
                 {c.metrics.map((m, j) => (
                   <div key={j} className="flex items-center gap-3">
-                    <m.icon className="w-5 h-5 text-neon-cyan" />
+                    <m.icon className="w-5 h-5 text-neon-pink" />
                     <span className="text-sm font-semibold text-foreground font-body">{m.label}</span>
                   </div>
                 ))}
